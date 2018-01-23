@@ -1,4 +1,4 @@
-SimzLab can be run on your desktop by opening the files with the open-source, Community Edition of LiveCode, version 8.0 or higher. Get LiveCode at [LiveCode.org](https://livecode.org/)
+SimzLab can be run on your desktop by opening the file SimzLab.rev with the open-source, Community Edition of LiveCode, version 8.0 or higher. Get LiveCode at [LiveCode.org](https://livecode.org/)
 
 This open-source copy of SimzLab has the networking buttons disabled because it is not able to open the encrypted, closed-source versions of files that are posted on the web server.
 
