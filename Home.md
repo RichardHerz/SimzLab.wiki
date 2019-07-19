@@ -10,11 +10,11 @@ Then, back here at GitHub, download a zipped file of this distribution
 
 ![Szl wiki image 01](https://github.com/RichardHerz/SimzLab/blob/master/web_pages/graphics/wiki_01.png)
 
-Open the folder and then open the file SimzLab.livecode 
+Open the folder and then open the file SimzLab.rev 
 
 ![Szl wiki image 02](https://github.com/RichardHerz/SimzLab/blob/master/web_pages/graphics/wiki_02.png)
 
-The in LiveCode Tools, select the left-hand "play" arrow cursor (the right-hand cursor is the development "edit" cursor). Then click the button "bootstep01" in the SimzLab.livecode stack. 
+The in LiveCode Tools, select the left-hand "play" arrow cursor (the right-hand cursor is the development "edit" cursor). Then click the button "bootstep01" in the SimzLab.rev stack. 
 
 ![Szl wiki image 03](https://github.com/RichardHerz/SimzLab/blob/master/web_pages/graphics/wiki_03.png)
 
