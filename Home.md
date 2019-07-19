@@ -10,7 +10,7 @@ Then, back here at GitHub, download a zipped file of this distribution
 
 ![Szl wiki image 01](https://github.com/RichardHerz/SimzLab/blob/master/web_pages/graphics/wiki_01.png)
 
-Open the folder and then open the file SimzLab.rev 
+Open the folder and then open the file SimzLab.rev (.rev extension is an older version of .livecode and is compatible)
 
 ![Szl wiki image 02](https://github.com/RichardHerz/SimzLab/blob/master/web_pages/graphics/wiki_02.png)
 
@@ -18,11 +18,13 @@ In LiveCode Tools, select the left-hand "play" arrow cursor (the right-hand curs
 
 ![Szl wiki image 03](https://github.com/RichardHerz/SimzLab/blob/master/web_pages/graphics/wiki_03.png)
 
-The SimzLab Directory will open. Select a course
+The SimzLab Directory will open. Select a course, e.g., Control Lab
 
 ![Szl wiki image 04](https://github.com/RichardHerz/SimzLab/blob/master/web_pages/graphics/wiki_04.png)
 
-In the Directory, select a Division and a Lab.
+In the Directory, select a Division and a Lab, e.g., Basics, Automatic Control
 ![Szl wiki image 05](https://github.com/RichardHerz/SimzLab/blob/master/web_pages/graphics/wiki_05.png)
+
+![Szl wiki image 06](https://github.com/RichardHerz/SimzLab/blob/master/web_pages/graphics/wiki_06.png)
 
 Please contact me if you wish to make a standalone app of the Lab. 
